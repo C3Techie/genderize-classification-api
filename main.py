@@ -6,6 +6,8 @@ import httpx
 from datetime import datetime, timezone
 import logging
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Genderize Classification API", version="1.0.0")
 
 # Enable CORS (allow all origins, headers, methods)
